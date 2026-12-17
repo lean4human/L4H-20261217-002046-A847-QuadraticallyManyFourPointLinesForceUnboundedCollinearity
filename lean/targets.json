@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-002046-A847-QuadraticallyManyFourPointLinesForceUnboundedCollinearity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "5200737364ff1d498dd8c6b5150244e139788978a936926858f34cdef5017cb5",
+      "source": {
+        "revision": "aeae3c398c885ae78db4a70b1dd18125d99b7eff",
+        "path": "README.md",
+        "sha256": "6a91ad1c22e6564c34e0f91ca3ac04c52c98c69350dc1675b04de8739f44557d",
+        "authors": [
+          "Paul Erdős",
+          "George Purdy"
+        ],
+        "locator": "Erdős (1995), p. 182 (PDF p. 18), problem 5 in the geometry section, paragraph beginning “George Purdy and I considered the following related problem,” divergence question. Erdős Problems 102, main statement.",
+        "prior_credit": "Conjectures.io records an affirmative Lean proof credited to JenW1N, accepted in production run 93 and approved on 15 December 2026.\nConjectures.io 将肯定结论的 Lean 证明归于 JenW1N。该站记录生产验证运行 93 通过，2026 年 12 月 15 日审查通过。"
+      },
+      "reading": {
+        "en": {
+          "statement": "For every fixed real number $c>0$ and every integer $M\\geq 0$, does there exist an integer $N\\geq 0$ such that for every $n\\geq N$, every $n$-point set $P\\subset\\mathbb{R}^2$ satisfying the density hypothesis has an affine line $\\ell$ with $|P\\cap\\ell|\\geq M$?\n\nEquivalently, let $h_c(n)$ be the minimum over the admissible $n$-point sets of the largest number of points on a single line, with $h_c(n)=+\\infty$ when there is no admissible set. Does $h_c(n)\\to+\\infty$ as $n\\to\\infty$ for each fixed $c>0$?",
+          "title": "Erdős–Purdy divergence of collinearity from quadratically many four-point lines",
+          "value": "The target makes the collinearity guarantee uniform over every planar configuration at a fixed density and makes the dependence of the size threshold on the requested collinearity explicit."
+        },
+        "zh": {
+          "statement": "对每个固定的实数 $c>0$ 及每个整数 $M\\geq 0$，是否存在整数 $N\\geq 0$，使得对所有 $n\\geq N$，每个满足密度假设的 $n$ 点集 $P\\subset\\mathbb{R}^2$ 都有一条仿射直线 $\\ell$ 满足 $|P\\cap\\ell|\\geq M$？\n\n等价地，令 $h_c(n)$ 为各个符合条件的 $n$ 点集的最大共线点数的最小值。当不存在符合条件的点集时，约定 $h_c(n)=+\\infty$。对每个固定的 $c>0$，当 $n\\to\\infty$ 时是否有 $h_c(n)\\to+\\infty$？",
+          "title": "二次量级的至少四点直线是否迫使最大共线点数趋于无穷",
+          "value": "形式化明确了在固定密度下，结论对所有平面点集一致成立，并写明点集规模门槛可依赖于要求的共线点数。"
+        }
+      }
+    }
+  }
 }
